@@ -8,6 +8,9 @@ export const metadata = {
   icons: {
     icon: "/icon.svg",
   },
+  verification: {
+    google: "UVonZ8xQWlSmS0uE612aDkw2EyxxVoJMODwf7vpLCAM",
+  },
 };
 
 export default function RootLayout({ children }) {
