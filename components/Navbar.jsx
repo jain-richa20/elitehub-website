@@ -77,7 +77,7 @@ export default function Navbar() {
 
         {/* Mobile Hamburger */}
         <button
-          className="md:hidden flex flex-col gap-1.5 p-1"
+          className="md:hidden ml-auto flex flex-col gap-1.5 p-1"
           onClick={() => setMenuOpen((v) => !v)}
           aria-label="Toggle menu"
         >
