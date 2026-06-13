@@ -358,7 +358,7 @@ export default function Services() {
               border: "1px solid rgba(124,58,237,0.15)",
             }}
           >
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
               {valueProps.map((vp) => (
                 <div key={vp.title} className="flex items-start gap-3">
                   <div className="rounded-xl flex items-center justify-center shrink-0" style={{
@@ -369,7 +369,7 @@ export default function Services() {
                   }}>
                     {vp.icon}
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="font-bold text-gray-900 mb-1" style={{
                       fontFamily: "var(--font-readex)",
                       fontSize: "12.5px",
