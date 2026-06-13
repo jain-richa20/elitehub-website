@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-brand-purple: #5B27BE;
+  --color-brand-light: #F4F0FF;
+  --color-brand-dark: #1A1A2E;
+
+  --font-readex: "Readex Pro", sans-serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: #000000;
+  background-color: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Input / textarea / select focus ring */
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #7c3aed !important;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+}
+
+/* Service card hover lift */
+.service-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(107, 33, 217, 0.14);
+}
+
+/* Smooth hover transitions for links and buttons */
+a, button {
+  transition: opacity 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+/* Blog card hover lift */
+.blog-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 40px rgba(91, 39, 190, 0.14);
+}
+
+/* ── Hero entrance animations ── */
+@keyframes heroFadeDown {
+  from { opacity: 0; transform: translateY(-18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes heroFadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes heroFadeRight {
+  from { opacity: 0; transform: translateX(48px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.hero-badge { animation: heroFadeDown  0.6s ease both; }
+.hero-h1    { animation: heroFadeUp    0.7s ease both 0.15s; }
+.hero-sub   { animation: heroFadeUp    0.7s ease both 0.28s; }
+.hero-ctas  { animation: heroFadeUp    0.7s ease both 0.42s; }
+.hero-stats { animation: heroFadeUp    0.7s ease both 0.55s; }
+.hero-card  { animation: heroFadeRight 0.85s ease both 0.22s; }
+
+/* Portfolio card hover overlay */
+.portfolio-card .port-overlay {
+  opacity: 0;
+  transition: opacity 0.28s ease;
+}
+.portfolio-card:hover .port-overlay {
+  opacity: 1;
+}
